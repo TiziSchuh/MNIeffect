@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Ebene_2" data-name="Ebene 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 166.98 192.82">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #f3665d;
+      }
+
+      .cls-2 {
+        fill: url(#Unbenannter_Verlauf_30);
+      }
+
+      .cls-3 {
+        fill: url(#Unbenannter_Verlauf_108);
+      }
+
+      .cls-4 {
+        fill: #f78a53;
+      }
+
+      .cls-5 {
+        fill: url(#Unbenannter_Verlauf_148);
+      }
+
+      .cls-6 {
+        clip-path: url(#clippath);
+      }
+
+      .cls-7 {
+        fill: url(#Unbenannter_Verlauf_16);
+      }
+    </style>
+    <linearGradient id="Unbenannter_Verlauf_148" data-name="Unbenannter Verlauf 148" x1="15.18" y1="132.12" x2="148.2" y2="55.32" gradientTransform="translate(58.52 -25.6) rotate(30)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b52f69"/>
+      <stop offset=".73" stop-color="#de3d67"/>
+      <stop offset="1" stop-color="#e85063"/>
+    </linearGradient>
+    <clipPath id="clippath">
+      <polygon class="cls-5" points="166.98 48.2 83.49 0 0 48.2 0 144.61 83.49 192.82 166.98 144.61 166.98 48.2"/>
+    </clipPath>
+    <linearGradient id="Unbenannter_Verlauf_108" data-name="Unbenannter Verlauf 108" x1="-6.57" y1="134.22" x2="172.91" y2="134.22" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e03e67"/>
+      <stop offset=".33" stop-color="#f3665d"/>
+      <stop offset="1" stop-color="#f78a53"/>
+    </linearGradient>
+    <linearGradient id="Unbenannter_Verlauf_16" data-name="Unbenannter Verlauf 16" x1="-.39" y1="147.43" x2="179.09" y2="147.43" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e03e67" stop-opacity=".5"/>
+      <stop offset=".33" stop-color="#f3665d" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#f78a53" stop-opacity=".5"/>
+    </linearGradient>
+    <linearGradient id="Unbenannter_Verlauf_30" data-name="Unbenannter Verlauf 30" x1="3.75" y1="162.06" x2="183.22" y2="162.06" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e03e67" stop-opacity=".2"/>
+      <stop offset=".33" stop-color="#f3665d" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#f78a53" stop-opacity=".2"/>
+    </linearGradient>
+  </defs>
+  <g id="Ebene_1-2" data-name="Ebene 1">
+    <g>
+      <polygon class="cls-5" points="166.98 48.2 83.49 0 0 48.2 0 144.61 83.49 192.82 166.98 144.61 166.98 48.2"/>
+      <g class="cls-6">
+        <path class="cls-3" d="M-6.57,145.58c8.77-1.18,105.14-15.04,105.14-15.04,0,0,69.28-38.84,74.11-40.51l.23,29.94-74.34,10.57L12.14,178.41-6.57,145.58Z"/>
+        <path class="cls-7" d="M-.39,158.8c8.77-1.19,105.14-15.05,105.14-15.05,0,0,69.27-38.84,74.1-40.51l.24,29.94-74.34,10.57-86.44,47.87L-.39,158.8Z"/>
+        <path class="cls-2" d="M3.75,173.43c8.77-1.19,105.13-15.05,105.13-15.05,0,0,69.28-38.84,74.11-40.51l.23,29.94-74.34,10.57-86.43,47.87L3.75,173.43Z"/>
+      </g>
+    </g>
+    <g>
+      <path class="cls-1" d="M9.35,69.85h4.87l2.01,7.27.69,2.84h.13l.68-2.84,2.01-7.27h4.87v20.51h-3.92v-6.35c0-2.31.4-7.31.62-9.52h-.09l-1.58,5.5-1.59,4.94h-2.26l-1.62-4.94-1.47-5.5h-.11c.24,2.21.62,7.21.62,9.52v6.35h-3.86V69.85Z"/>
+      <path class="cls-1" d="M28.51,69.85h4.75l4.32,10.2,1.76,4.51h.1c-.2-2.16-.64-5.04-.64-7.46v-7.25h4.43v20.51h-4.76l-4.32-10.22-1.75-4.48h-.11c.21,2.27.64,5.01.64,7.43v7.27h-4.42V69.85Z"/>
+      <path class="cls-1" d="M46.38,86.47h4.79v-12.73h-4.79v-3.89h14.22v3.89h-4.79v12.73h4.79v3.89h-14.22V86.47Z"/>
+      <path class="cls-4" d="M62.78,82.55c0-5.11,3.94-8.18,8.12-8.18,4.82,0,7.35,3.25,7.35,7.5,0,.84-.13,1.68-.19,2.07h-11.85v-3.11h8.72l-.73.89c0-2.51-1.09-3.83-3.14-3.83-2.29,0-3.79,1.55-3.79,4.66s1.76,4.66,4.8,4.66c1.41,0,2.63-.38,4.02-1.08l1.53,2.79c-1.78,1.14-4.1,1.82-6.19,1.82C66.56,90.74,62.78,87.74,62.78,82.55Z"/>
+      <path class="cls-4" d="M79.37,74.93l4.28-.18h9.84v3.63h-14.12V74.93ZM83.49,74.34c0-3.57,2.09-6.4,6.99-6.4,1.78,0,3.41.39,4.72.83l-.89,3.41c-.99-.38-2.08-.61-3.26-.61-1.99,0-2.93.86-2.93,2.75v16.04h-4.63V74.34Z"/>
+      <path class="cls-4" d="M93.22,74.75h14.11v3.63h-14.11V74.75ZM97.34,74.34c0-3.57,2.09-6.4,6.99-6.4,1.78,0,3.41.39,4.72.83l-.89,3.41c-.99-.38-2.08-.61-3.26-.61-1.99,0-2.93.86-2.93,2.75v16.04h-4.63V74.34Z"/>
+      <path class="cls-4" d="M108.73,82.55c0-5.11,3.94-8.18,8.12-8.18,4.82,0,7.36,3.25,7.36,7.5,0,.84-.13,1.68-.2,2.07h-11.84v-3.11h8.71l-.73.89c0-2.51-1.09-3.83-3.14-3.83-2.29,0-3.79,1.55-3.79,4.66s1.76,4.66,4.8,4.66c1.42,0,2.64-.38,4.02-1.08l1.54,2.79c-1.79,1.14-4.1,1.82-6.19,1.82C112.52,90.74,108.73,87.74,108.73,82.55Z"/>
+      <path class="cls-4" d="M126.1,82.57c0-5.2,4.23-8.2,9.03-8.2,2.47,0,4.54.87,5.85,2.12l-2.13,2.87c-1.19-.86-2.29-1.25-3.46-1.25-2.69,0-4.54,1.75-4.54,4.46s1.82,4.43,4.38,4.43c1.64,0,2.99-.71,4.11-1.49l1.87,2.93c-1.88,1.58-4.28,2.3-6.41,2.3C129.87,90.74,126.1,87.75,126.1,82.57Z"/>
+      <path class="cls-4" d="M146.48,83.89v-5.51h-3.94v-3.45l4.14-.18.6-4.78h3.83v4.78h6.58v3.63h-6.58v5.45c0,2.38,1,3.27,3.28,3.27,1.17,0,2.17-.24,3.09-.55l.83,3.35c-1.38.41-3.02.84-5.1.84C148.24,90.74,146.48,87.99,146.48,83.89Z"/>
+    </g>
+  </g>
+</svg>
