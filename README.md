@@ -1,6 +1,6 @@
 <h1><code>MNIeffect</code> Package <img align="right" src="img/logo/MNIeffect.svg" width="110"></h1>
 
-This package implements the effect size measures of first-order Measurement Non-Invariance (MNI) in [Schuhbeck et al. (2026a)](https://doi.org/10.31234/osf.io/sjtp3_v2) for linear common factor models with (jointly) normally distributed factors.
+This package implements the effect size measures of first-order Measurement Non-Invariance (MNI) in [Schuhbeck et al. (2026)](https://doi.org/10.31234/osf.io/sjtp3_v2) for linear common factor models with (jointly) normally distributed factors.
 
 ## Installation 
 
@@ -10,6 +10,13 @@ remotes::install_github("TiziSchuh/MNIeffect")
 ```
 
 _Note: Bug reports, suggestions and feedback are always welcome -> schuhbeck@psych.uni-frankfurt.de_
+
+## Citation
+
+If you use `MNIeffect` for your publication, please cite:
+
+Schuhbeck, T. M. B., Partsch, M. V., Sterner, P., & Goretzko, D. (2026, November 14). Effect-Based Assessments of Intergroup Comparability – The Practical Impact of Measurement Non-Invariance & Differential Item Functioning on Psychological Tests and Scales. Retrieved from osf.io/preprints/psyarxiv/sjtp3_v2
+
 
 # Quick Overview
 
@@ -139,9 +146,9 @@ Option `pooled` may be suitable, for instance, if pairwise comparisons to the re
 
 # References
 
-Schuhbeck, T. M. B., Partsch, M. V., Sterner, P., & Goretzko, D. (2026a, November 14). Effect-Based Assessments of Intergroup Comparability – The Practical Impact of Measurement Non-Invariance & Differential Item Functioning on Psychological Tests and Scales. Retrieved from osf.io/preprints/psyarxiv/sjtp3_v2 [^2]
+Schuhbeck, T. M. B., Partsch, M. V., Sterner, P., & Goretzko, D. (2026, November 14). Effect-Based Assessments of Intergroup Comparability – The Practical Impact of Measurement Non-Invariance & Differential Item Functioning on Psychological Tests and Scales. Retrieved from osf.io/preprints/psyarxiv/sjtp3_v2 [^2]
 
-Schuhbeck, T. M. B., Sterner, P., & Goretzko, D. (2026b). Quantifying Measurement Non-Invariance Beyond Simple Structure: The Closed Formulas of Universal Effect Size Measures for MI. Structural Equation Modeling: A Multidisciplinary Journal, 33(1), 81-88.
+Schuhbeck, T. M. B., Sterner, P., & Goretzko, D. (2026a). Quantifying Measurement Non-Invariance Beyond Simple Structure: The Closed Formulas of Universal Effect Size Measures for MI. Structural Equation Modeling: A Multidisciplinary Journal, 33(1), 81-88.
 
 [^2]: The source code for the empirical illustration can be found in this repository under `illustration/`.
 
