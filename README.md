@@ -11,12 +11,6 @@ remotes::install_github("TiziSchuh/MNIeffect")
 
 _Note: Bug reports, suggestions and feedback are always welcome -> schuhbeck@psych.uni-frankfurt.de_
 
-## Citation
-
-If you use `MNIeffect` for your publication, please cite:
-
-Schuhbeck, T. M. B., Partsch, M. V., Sterner, P., & Goretzko, D. (2026, November 14). Effect-Based Assessments of Intergroup Comparability – The Practical Impact of Measurement Non-Invariance & Differential Item Functioning on Psychological Tests and Scales. Retrieved from osf.io/preprints/psyarxiv/sjtp3_v2
-
 
 # Quick Overview
 
@@ -146,7 +140,11 @@ Option `pooled` may be suitable, for instance, if pairwise comparisons to the re
 
 # References
 
+If you use `MNIeffect`,  please cite:
+
 Schuhbeck, T. M. B., Partsch, M. V., Sterner, P., & Goretzko, D. (2026, November 14). Effect-Based Assessments of Intergroup Comparability – The Practical Impact of Measurement Non-Invariance & Differential Item Functioning on Psychological Tests and Scales. Retrieved from osf.io/preprints/psyarxiv/sjtp3_v2 [^2]
+
+Implementation based on the formulas in:
 
 Schuhbeck, T. M. B., Sterner, P., & Goretzko, D. (2026a). Quantifying Measurement Non-Invariance Beyond Simple Structure: The Closed Formulas of Universal Effect Size Measures for MI. Structural Equation Modeling: A Multidisciplinary Journal, 33(1), 81-88.
 
