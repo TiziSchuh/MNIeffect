@@ -15,10 +15,10 @@ remotes::install_github("TiziSchuh/MNIeffect")
 # Quick Overview
 
 All functions in this package require a multigroup `lavaan` fit object as their input and return a dataframe of non-invariance values relative to the chosen baseline (see documentation). 
-The main functions are:
-* `EAD` returns (_Cohen's-d_-like) group and (_Cohen's-f_-like) across-group MNI effect sizes on item/sumscore level
-* `MNIdir` returns corresponding MNI effect directions
-* `ED` returns impacts of MNI on observed item/sumscore means
+The main functions return values for both item and sumscore responses:
+* `EAD` returns (_Cohen's-d_-like) group effects and (_Cohen's-f_-like) across-group effects 
+* `MNIdir` returns corresponding effect directions
+* `ED` returns values describing the impact of non-invariance on observed means
 
 
 ## Code Example: Holzinger-Swineford
