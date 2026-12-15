@@ -1,0 +1,26 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
+cff-version: 1.2.0
+title: MNIeffect
+message: >-
+  If you use this software, please cite it using the
+  metadata from this file.
+type: software
+authors:
+  - given-names: Tizian Maria Benedikt
+    family-names: Schuhbeck
+    email: schuhbeck@psych.uni-frankfurt.de
+    orcid: 'https://orcid.org/0009-0005-5903-674X'
+    affiliation: Goethe-Universität Frankfurt
+repository-code: 'https://github.com/TiziSchuh/MNIeffect'
+abstract: >-
+  R-Package for Effect Sizes of Measurement Non-Invariance
+  (MNI)
+keywords:
+  - effect size
+  - factor analysis
+  - measurement invariance
+license: Apache-2.0
+version: v1.0.0
+date-released: '2026-11-23'
