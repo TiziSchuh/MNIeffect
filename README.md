@@ -35,10 +35,9 @@ model <- ' visual  =~ x1 + x2 + x3
 fit <- cfa(model, data = HolzingerSwineford1939, group = "school")
 ```
 
-_Note: The following tables were modified to display values rounded to two decimal places for simplicity._
 
 ```R
-> EAD(fit, std = "global")
+> EAD(fit, std = "global") |> round(2)
 
               X1   X2   X3   X4   X5   X6   X7   X8   X9 Sumscore
 Pasteur     0.00 0.14 0.23 0.21 0.28 0.25 0.23 0.04 0.05     0.07
@@ -50,7 +49,7 @@ Total       0.00 0.13 0.23 0.22 0.29 0.26 0.24 0.04 0.05     0.07
 
 
 ```R 
-> MNIdir(fit)
+> MNIdir(fit) |> round(2)
 
                X1    X2    X3    X4    X5    X6    X7    X8    X9 Sumscore
 Pasteur      1.00 -0.64  0.94 -1.00 -1.00 -1.00  1.00  0.93  0.90    -0.88
@@ -64,7 +63,7 @@ Total        0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00     0.00
 
 
 ```R
-> ED(fit, baseline = "Pasteur")
+> ED(fit, baseline = "Pasteur") |> round(2)
 
                X1   X2    X3   X4   X5   X6    X7    X8    X9 Sumscore
 Pasteur      0.00 0.00  0.00 0.00 0.00 0.00  0.00  0.00  0.00     0.00
